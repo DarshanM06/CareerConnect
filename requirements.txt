@@ -1,0 +1,14 @@
+# CareerConnect: Python Tooling & Salesforce REST/Bulk API Dependencies
+# ---------------------------------------------------------------------
+# Core Salesforce metadata (Objects, Flows, Dashboards) is managed via
+# sfdx-project.json and package.xml.
+#
+# These Python libraries support:
+# - Programmatic Salesforce REST/Bulk API data operations
+# - CSV data processing and validation
+# - Environment variable configuration for Connected App authentication
+
+simple-salesforce>=1.12.6
+pandas>=2.2.0
+requests>=2.31.0
+python-dotenv>=1.0.1

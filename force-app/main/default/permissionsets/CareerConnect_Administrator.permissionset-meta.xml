@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Provides full administrative and recruitment coordinator access to CareerConnect objects, tabs, flows, and fields.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>CareerConnect Administrator</label>
+    
+    <!-- Application Visibility -->
+    <applicationVisibilities>
+        <application>CareerConnect</application>
+        <visible>true</visible>
+    </applicationVisibilities>
+
+    <!-- Object Permissions -->
+    <objectPermissions>
+        <allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit>
+        <allowRead>true</allowRead><modifyAllRecords>true</modifyAllRecords><object>Student__c</object><viewAllRecords>true</viewAllRecords>
+    </objectPermissions>
+    <objectPermissions>
+        <allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit>
+        <allowRead>true</allowRead><modifyAllRecords>true</modifyAllRecords><object>Company__c</object><viewAllRecords>true</viewAllRecords>
+    </objectPermissions>
+    <objectPermissions>
+        <allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit>
+        <allowRead>true</allowRead><modifyAllRecords>true</modifyAllRecords><object>Job__c</object><viewAllRecords>true</viewAllRecords>
+    </objectPermissions>
+    <objectPermissions>
+        <allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit>
+        <allowRead>true</allowRead><modifyAllRecords>true</modifyAllRecords><object>Application__c</object><viewAllRecords>true</viewAllRecords>
+    </objectPermissions>
+    <objectPermissions>
+        <allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit>
+        <allowRead>true</allowRead><modifyAllRecords>true</modifyAllRecords><object>Interview__c</object><viewAllRecords>true</viewAllRecords>
+    </objectPermissions>
+
+    <!-- Student Custom Fields (Non-required & Formulas) -->
+    <fieldPermissions><editable>true</editable><field>Student__c.Skills__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Student__c.Certifications__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Student__c.Certifications_Count__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Student__c.Internship_Experience__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Student__c.Internship_Experience_Months__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Student__c.Projects_Completed__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>false</editable><field>Student__c.Employability_Score__c</field><readable>true</readable></fieldPermissions>
+
+    <!-- Company Custom Fields (Non-required) -->
+    <fieldPermissions><editable>true</editable><field>Company__c.Website__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Company__c.Company_Size__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Company__c.Contact_Email__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Company__c.HR_Contact_Name__c</field><readable>true</readable></fieldPermissions>
+
+    <!-- Job Custom Fields (Non-required) -->
+    <fieldPermissions><editable>true</editable><field>Job__c.Required_Skills__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Job__c.Package_LPA__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Job__c.Job_Location__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Job__c.Openings_Count__c</field><readable>true</readable></fieldPermissions>
+
+    <!-- Application Custom Fields (Non-required & Formulas) -->
+    <fieldPermissions><editable>false</editable><field>Application__c.Eligibility_Status__c</field><readable>true</readable></fieldPermissions>
+
+    <!-- Interview Custom Fields (Non-required) -->
+    <fieldPermissions><editable>true</editable><field>Interview__c.Feedback__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Interview__c.Interviewer_Name__c</field><readable>true</readable></fieldPermissions>
+
+    <!-- Tab Visibilities -->
+    <tabSettings><tab>Student__c</tab><visibility>Visible</visibility></tabSettings>
+    <tabSettings><tab>Company__c</tab><visibility>Visible</visibility></tabSettings>
+    <tabSettings><tab>Job__c</tab><visibility>Visible</visibility></tabSettings>
+    <tabSettings><tab>Application__c</tab><visibility>Visible</visibility></tabSettings>
+    <tabSettings><tab>Interview__c</tab><visibility>Visible</visibility></tabSettings>
+</PermissionSet>

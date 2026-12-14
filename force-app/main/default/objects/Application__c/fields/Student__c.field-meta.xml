@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Student__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <description>Applying Student record</description>
+    <externalId>false</externalId>
+    <label>Student</label>
+    <referenceTo>Student__c</referenceTo>
+    <relationshipLabel>Applications Submitted</relationshipLabel>
+    <relationshipName>Applications</relationshipName>
+    <required>true</required>
+    <trackHistory>true</trackHistory>
+    <type>Lookup</type>
+</CustomField>

@@ -1,0 +1,16 @@
+Student_Email,Job_Title,Application_Date__c,Application_Status__c
+aarav.sharma@example.edu,Associate Cloud Engineer,2026-10-01,Selected
+aarav.sharma@example.edu,Salesforce Developer Trainee,2026-10-05,Shortlisted
+ananya.iyer@example.edu,Junior Data Analyst,2026-10-02,Interviewing
+ananya.iyer@example.edu,Frontend Software Engineer,2026-10-06,Shortlisted
+rohan.patel@example.edu,Salesforce Developer Trainee,2026-10-03,Interviewing
+rohan.patel@example.edu,Associate Cloud Engineer,2026-10-08,Applied
+sneha.reddy@example.edu,Associate Cloud Engineer,2026-10-04,Interviewing
+sneha.reddy@example.edu,Information Security Analyst,2026-10-10,Applied
+vikram.malhotra@example.edu,Frontend Software Engineer,2026-10-05,Interviewing
+vikram.malhotra@example.edu,Junior Data Analyst,2026-10-11,Rejected
+priya.nair@example.edu,Information Security Analyst,2026-10-02,Selected
+aditya.verma@example.edu,Junior Data Analyst,2026-10-07,Applied
+ishita.mukherjee@example.edu,Associate Cloud Engineer,2026-10-09,Applied
+karan.singhania@example.edu,Frontend Software Engineer,2026-10-12,Rejected
+meera.joshi@example.edu,Salesforce Developer Trainee,2026-10-03,Selected

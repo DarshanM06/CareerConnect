@@ -1,0 +1,6 @@
+Student_Email,Job_Title,Interview_Date__c,Interview_Round__c,Result__c,Interviewer_Name__c,Feedback__c
+aarav.sharma@example.edu,Associate Cloud Engineer,2026-10-15T10:00:00Z,Round 3 - System Design & Coding,Passed,Rajesh Verma,"Exceptional grasp of cloud architecture, distributed systems, and Apex triggers."
+ananya.iyer@example.edu,Junior Data Analyst,2026-10-16T11:30:00Z,Round 2 - Technical Interview,Passed,Pooja Hegde,"Outstanding query optimization, statistical reasoning, and clear communication."
+rohan.patel@example.edu,Salesforce Developer Trainee,2026-10-18T14:00:00Z,Round 2 - Technical Interview,Scheduled,Siddharth Sen,"Technical round scheduled focusing on Apex triggers, governor limits, and LWC."
+vikram.malhotra@example.edu,Frontend Software Engineer,2026-10-17T15:00:00Z,Round 1 - Online Assessment,Passed,Technical Evaluator,"Scored 92% in React DOM, asynchronous state handling, and CSS grid layouts."
+priya.nair@example.edu,Information Security Analyst,2026-10-19T16:30:00Z,Round 4 - HR & Culture Fit,Passed,Neha Kapoor,"Excellent alignment with core security values, analytical mindset, and leadership potential."

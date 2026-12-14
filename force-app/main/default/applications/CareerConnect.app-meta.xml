@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#004B87</headerColor>
+        <shouldOverrideOrgTheme>true</shouldOverrideOrgTheme>
+    </brand>
+    <description>CareerConnect - Enterprise Student Placement and Recruitment Intelligence System powered by Salesforce Cloud. Unifies student talent tracking, company management, job requisition, automated candidate eligibility evaluation, and placement analytics.</description>
+    <formFactors>Large</formFactors>
+    <formFactors>Small</formFactors>
+    <label>CareerConnect</label>
+    <navType>Standard</navType>
+    <tabs>standard-home</tabs>
+    <tabs>Student__c</tabs>
+    <tabs>Company__c</tabs>
+    <tabs>Job__c</tabs>
+    <tabs>Application__c</tabs>
+    <tabs>Interview__c</tabs>
+    <tabs>standard-report</tabs>
+    <tabs>standard-Dashboard</tabs>
+    <uiType>Lightning</uiType>
+</CustomApplication>

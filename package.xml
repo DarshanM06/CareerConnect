@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>CareerConnect</members>
+        <name>CustomApplication</name>
+    </types>
+    <types>
+        <members>Student__c</members>
+        <members>Company__c</members>
+        <members>Job__c</members>
+        <members>Application__c</members>
+        <members>Interview__c</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>Student__c.*</members>
+        <members>Company__c.*</members>
+        <members>Job__c.*</members>
+        <members>Application__c.*</members>
+        <members>Interview__c.*</members>
+        <name>CustomField</name>
+    </types>
+    <types>
+        <members>Student__c</members>
+        <members>Company__c</members>
+        <members>Job__c</members>
+        <members>Application__c</members>
+        <members>Interview__c</members>
+        <name>CustomTab</name>
+    </types>
+    <types>
+        <members>Student__c-Student Layout</members>
+        <members>Company__c-Company Layout</members>
+        <members>Job__c-Job Layout</members>
+        <members>Application__c-Application Layout</members>
+        <members>Interview__c-Interview Layout</members>
+        <name>Layout</name>
+    </types>
+    <types>
+        <members>Application_Status_Automation</members>
+        <members>New_Application_Notification</members>
+        <members>Job_Eligibility_Tracking</members>
+        <name>Flow</name>
+    </types>
+    <types>
+        <members>CareerConnect_Administrator</members>
+        <name>PermissionSet</name>
+    </types>
+    <types>
+        <members>CareerConnect_Reports</members>
+        <members>CareerConnect_Reports/Student_Placement_Status_Report</members>
+        <members>CareerConnect_Reports/Applications_by_Company_and_Status</members>
+        <members>CareerConnect_Reports/Employability_Score_Analysis</members>
+        <name>Report</name>
+    </types>
+    <types>
+        <members>CareerConnect_Dashboards</members>
+        <members>CareerConnect_Dashboards/CareerConnect_Placement_Intelligence_Dashboard</members>
+        <name>Dashboard</name>
+    </types>
+    <types>
+        <members>Student__c.All</members>
+        <members>Company__c.All</members>
+        <members>Job__c.All</members>
+        <members>Application__c.All</members>
+        <members>Interview__c.All</members>
+        <name>ListView</name>
+    </types>
+    <version>62.0</version>
+</Package>

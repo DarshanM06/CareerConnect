@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Employability_Score__c</fullName>
+    <description>Illustrative 100-point composite employability index: Academic (40 pts) + Internships (20 pts) + Certifications (20 pts) + Projects (20 pts). Designed with BLANKVALUE guards against null fields.</description>
+    <externalId>false</externalId>
+    <formula>(
+  /* 1. Academic Performance (Max 40 points) */
+  (MIN(10, MAX(0, BLANKVALUE(CGPA__c, 0))) / 10.0) * 40
+)
++
+(
+  /* 2. Internship Experience (Max 20 points) */
+  IF(BLANKVALUE(Internship_Experience_Months__c, 0) >= 6, 20,
+    IF(BLANKVALUE(Internship_Experience_Months__c, 0) >= 3, 15,
+      IF(BLANKVALUE(Internship_Experience_Months__c, 0) >= 1, 10,
+        IF(ISPICKVAL(Internship_Experience__c, "Yes"), 10, 0)
+      )
+    )
+  )
+)
++
+(
+  /* 3. Certifications (Max 20 points - 10 pts per certification up to 2) */
+  MIN(20, BLANKVALUE(Certifications_Count__c, 0) * 10)
+)
++
+(
+  /* 4. Projects Completed (Max 20 points - 5 pts per project up to 4) */
+  MIN(20, BLANKVALUE(Projects_Completed__c, 0) * 5)
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Composite benchmark score out of 100 calculated from Academics, Internships, Certifications, and Projects.</inlineHelpText>
+    <label>Employability Score</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

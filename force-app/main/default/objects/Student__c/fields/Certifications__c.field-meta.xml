@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Certifications__c</fullName>
+    <description>Details of industry certifications achieved</description>
+    <externalId>false</externalId>
+    <inlineHelpText>e.g., Salesforce Certified Associate, AWS Cloud Practitioner, Java SE Programmer</inlineHelpText>
+    <label>Certifications</label>
+    <length>1000</length>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

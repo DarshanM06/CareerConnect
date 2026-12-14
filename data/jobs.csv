@@ -1,0 +1,6 @@
+Name,Company_Name,Minimum_CGPA__c,Required_Skills__c,Package__c,Package_LPA__c,Job_Location__c,Job_Status__c,Openings_Count__c
+Associate Cloud Engineer,CloudTech Solutions,7.50,"AWS, Salesforce, Linux, Python, Docker",850000,8.50,Bengaluru,Open,5
+Junior Data Analyst,DataNova Analytics,7.00,"SQL, Python, Tableau, Statistics, Excel",650000,6.50,Hyderabad,Open,4
+Salesforce Developer Trainee,ApexGlobal Consulting,7.20,"Salesforce, Apex, SOQL, LWC, JavaScript",750000,7.50,Mumbai,Open,6
+Frontend Software Engineer,DataNova Analytics,6.80,"JavaScript, React, HTML5, CSS3, REST APIs",600000,6.00,Remote,Open,3
+Information Security Analyst,CyberNexus Systems,7.80,"Network Security, Linux, Python, Cryptography, SIEM",900000,9.00,Pune,Open,2

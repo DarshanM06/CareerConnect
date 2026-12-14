@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Company_ID__c</fullName>
+    <displayFormat>CMP-{000}</displayFormat>
+    <externalId>true</externalId>
+    <label>Company ID</label>
+    <startingNumber>101</startingNumber>
+    <type>AutoNumber</type>
+</CustomField>

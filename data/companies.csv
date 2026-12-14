@@ -1,0 +1,5 @@
+Name,Industry__c,Location__c,Website__c,Company_Size__c,Contact_Email__c,HR_Contact_Name__c
+CloudTech Solutions,Cloud Computing & SaaS,Bengaluru,https://cloudtech-solutions.example.com,Enterprise (501-5000 employees),careers@cloudtech.example.com,Rajesh Verma
+DataNova Analytics,Information Technology,Hyderabad,https://datanova.example.com,Mid-Size (51-500 employees),recruitment@datanova.example.com,Pooja Hegde
+ApexGlobal Consulting,Management Consulting,Mumbai,https://apexglobal.example.com,Global MNC (5000+ employees),talent@apexglobal.example.com,Siddharth Sen
+CyberNexus Systems,Cybersecurity,Pune,https://cybernexus.example.com,Mid-Size (51-500 employees),hr@cybernexus.example.com,Neha Kapoor

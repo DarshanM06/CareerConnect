@@ -1,0 +1,11 @@
+Name,Email__c,Department__c,CGPA__c,Skills__c,Graduation_Year__c,Certifications__c,Certifications_Count__c,Internship_Experience__c,Internship_Experience_Months__c,Projects_Completed__c,Placement_Status__c
+Aarav Sharma,aarav.sharma@example.edu,Computer Science & Engineering,8.85,"Java, Python, Salesforce, AWS, Git",2025,"Salesforce Certified Associate, AWS Cloud Practitioner",2,Yes,6,4,Placed
+Ananya Iyer,ananya.iyer@example.edu,Information Technology,9.20,"Python, SQL, Tableau, Machine Learning, PowerBI",2025,"Google Data Analytics, IBM AI Engineering",2,Yes,4,3,In Progress
+Rohan Patel,rohan.patel@example.edu,Computer Science & Engineering,7.60,"Salesforce, Apex, LWC, Java, JavaScript",2025,"Salesforce Platform Developer I",1,Yes,3,2,In Progress
+Sneha Reddy,sneha.reddy@example.edu,Electronics & Communication,8.10,"C++, Python, Embedded Systems, IoT, Linux",2025,"Cisco Certified Network Associate (CCNA)",1,Yes,2,3,In Progress
+Vikram Malhotra,vikram.malhotra@example.edu,Computer Science & Engineering,6.90,"JavaScript, React, Node.js, HTML5, CSS3",2025,"Meta Frontend Developer Professional Certificate",1,No,0,3,In Progress
+Priya Nair,priya.nair@example.edu,Information Technology,8.45,"Network Security, Python, Linux, SIEM, Cryptography",2025,"CompTIA Security+, CEH Practical",2,Yes,6,4,Placed
+Aditya Verma,aditya.verma@example.edu,Mechanical Engineering,7.15,"Python, SQL, Data Analysis, AutoCAD, MATLAB",2025,"None",0,Yes,2,2,In Progress
+Ishita Mukherjee,ishita.mukherjee@example.edu,Electronics & Communication,7.90,"Java, SQL, Cloud Computing, Linux, OOP",2025,"AWS Certified Solutions Architect Associate",1,No,0,2,In Progress
+Karan Singhania,karan.singhania@example.edu,Computer Science & Engineering,6.40,"HTML, CSS, JavaScript, Core Java",2025,"None",0,No,0,1,Not Applied
+Meera Joshi,meera.joshi@example.edu,Information Technology,8.70,"Salesforce, Apex, SOQL, LWC, REST APIs",2025,"Salesforce Certified Administrator, Salesforce Associate",2,Yes,5,3,Placed

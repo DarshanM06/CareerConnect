@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Industry__c</fullName>
+    <description>Industry domain of the recruiting enterprise</description>
+    <externalId>false</externalId>
+    <label>Industry</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>Information Technology</fullName><default>true</default><label>Information Technology</label></value>
+            <value><fullName>Cloud Computing &amp; SaaS</fullName><default>false</default><label>Cloud Computing &amp; SaaS</label></value>
+            <value><fullName>Financial Services &amp; FinTech</fullName><default>false</default><label>Financial Services &amp; FinTech</label></value>
+            <value><fullName>Management Consulting</fullName><default>false</default><label>Management Consulting</label></value>
+            <value><fullName>E-Commerce &amp; Internet</fullName><default>false</default><label>E-Commerce &amp; Internet</label></value>
+            <value><fullName>Healthcare &amp; Life Sciences</fullName><default>false</default><label>Healthcare &amp; Life Sciences</label></value>
+            <value><fullName>Cybersecurity</fullName><default>false</default><label>Cybersecurity</label></value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

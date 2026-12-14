@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>CUST_NAME</field>
+    </columns>
+    <columns>
+        <field>Application__c.Student__c</field>
+    </columns>
+    <columns>
+        <field>Application__c.Job__c</field>
+    </columns>
+    <columns>
+        <field>Application__c.Eligibility_Status__c</field>
+    </columns>
+    <columns>
+        <field>Application__c.Application_Date__c</field>
+    </columns>
+    <description>Tracks total student candidate applications categorized by recruiting organization and application progress stage.</description>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Application__c.Application_Status__c</field>
+        <sortOrder>Asc</sortOrder>
+    </groupingsDown>
+    <name>Applications by Company and Status</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>CustomEntity$Application__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+</Report>
